@@ -22,8 +22,10 @@ near-solid rock you have to dig through.
 
 ## Results
 
-One run of about 1 billion steps (roughly 3 GPU-hours on an A100 and an H100).
-Scores are from games with fresh random caves the agent never trained on:
+One run of about 1 billion steps, trained on **NERSC Perlmutter** and an H100:
+the first 436M steps on a single Perlmutter A100 (~1.5 A100-hours), then the
+remaining 564M on an H100 (~1.2 H100-hours). Scores are from games with fresh
+random caves the agent never trained on:
 
 | | |
 |---|---|
@@ -99,7 +101,7 @@ Rough training speed (agent steps per second):
 | GPU | Games | Steps/s |
 |---|---|---|
 | RTX 4060 laptop | 256 | ~12,500 |
-| A100 | 1024 | ~84,000 |
+| A100 (NERSC Perlmutter) | 1024 | ~84,000 |
 | H100 | 1024 | ~130,000 |
 
 ## How it works
